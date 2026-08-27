@@ -9,11 +9,14 @@
 
 <body>
 
-    <div> <!--cabeçalho da pagina-->
+    <!--cabeçalho da pagina-->
+    <div>
         <h1>Julius Robert Oppenheimer</h1>
         <h2>Pai da Bomba Atômica</h2>
     </div>
-    <div>  <!--historia de Oppenheimer-->
+
+    <!--historia de Oppenheimer-->
+    <div>
         <p>J. Robert Oppenheimer (1904–1967) foi um dos físicos mais brilhantes do século XX. Sua trajetória ficou
             marcada
             por liderar a criação da arma mais destrutiva da humanidade e, posteriormente, pelos dilemas morais que
@@ -40,9 +43,11 @@
             legado permanece como o maior símbolo dos limites éticos da ciência.</p>
     </div>
 
-    <div><img src="robert-oppenheimer-perfil.webp" alt="oppenheimer de perfil"></div> <!--Imagem de perfil Oppenheimer-->
+    <!--Imagem de perfil Oppenheimer-->
+    <div><img src="robert-oppenheimer-perfil.webp" alt="oppenheimer de perfil"></div>
 
-    <div> <!--Lista não ordenada: marcos da vida-->
+    <!--Lista não ordenada: marcos da vida-->
+    <div>
         <h2>Marcos de sua vida</h2>
         <ul>
             <li>1904: Nasce em Nova York no dia 22 de abril.</li>
@@ -59,38 +64,46 @@
         </ul>
     </div>
 
-    <div> <!--Lista ordenada: quem trabalhou no Projeto Manhattan-->
+    <!--Lista ordenada: quem trabalhou no Projeto Manhattan-->
+    <div>
         <h2>Cientistas que trabalharam no Projeto Manhattan</h2>
         <ol>
-            <li>Enrico Fermi: Físico italiano que criou o primeiro reator nuclear do mundo (Chicago Pile-1). Ele foi
+            <li><a href="https://pt.wikipedia.org/wiki/Enrico_Fermi" target="_blank">Enrico Fermi</a>: Físico italiano
+                que criou o primeiro reator nuclear do mundo (Chicago Pile-1). Ele foi
                 fundamental
                 para validar a reação em cadeia e supervisionou a física experimental em Los Alamos.</li>
-            <li>Richard Feynman: Um jovem e brilhante físico teórico que liderou o grupo de computação humana (cálculos
+            <li><a href="https://pt.wikipedia.org/wiki/Richard_Feynman" target="_blank">Richard Feynman</a>: Um jovem e
+                brilhante físico teórico que liderou o grupo de computação humana (cálculos
                 matemáticos
                 complexos) e ficou famoso por sua excentricidade e por abrir cofres de segurança do projeto.</li>
-            <li>Hans Bethe: Físico alemão nomeado por Oppenheimer como o chefe da Divisão Teórica em Los Alamos. Ele
+            <li><a href="http://pt.wikipedia.org/wiki/Hans_Bethe" target="_blank">Hans Bethe</a>: Físico alemão nomeado
+                por Oppenheimer como o chefe da Divisão Teórica em Los Alamos. Ele
                 coordenou os
                 cálculos de rendimento da explosão e depois ganhou o Prêmio Nobel.</li>
-            <li>Edward Teller: Físico húngaro que focou no desenvolvimento da implosão, mas que frequentemente entrava
+            <li><a href="https://pt.wikipedia.org/wiki/Edward_Teller" target="_blank">Edward Teller</a>: Físico húngaro
+                que focou no desenvolvimento da implosão, mas que frequentemente entrava
                 em
                 conflito
                 com Oppenheimer porque queria focar na criação de uma bomba ainda mais destrutiva: a bomba de hidrogênio
                 (fusão
                 nuclear).</li>
-            <li>Niels Bohr: Físico dinamarquês e mentor de uma geração. Ele fugiu da Europa ocupada pelos nazistas e
+            <li><a href="https://pt.wikipedia.org/wiki/Niels_Bohr" target="_blank">Niels Bohr</a>: Físico dinamarquês e
+                mentor de uma geração. Ele fugiu da Europa ocupada pelos nazistas e
                 atuou
                 como um
                 consultor sênior em Los Alamos sob o codinome de "Nicholas Baker", servindo também como uma bússola
                 moral
                 para os
                 cientistas.</li>
-            <li>Klaus Fuchs: Físico alemão que trabalhou nos cálculos de implosão da bomba de plutônio. Mais tarde,
+            <li><a href="https://pt.wikipedia.org/wiki/Klaus_Fuchs" target="_blank">Klaus Fuchs</a>: Físico alemão que
+                trabalhou nos cálculos de implosão da bomba de plutônio. Mais tarde,
                 descobriu-se que
                 ele era um espião soviético que passou segredos cruciais do projeto para a URSS.</li>
         </ol>
     </div>
 
-    <div> <!--Tabela: conflito ético-->
+    <!--Tabela: conflito ético-->
+    <div>
         <h2>O Conflito Ético de Oppenheimer: Da Bomba ao Arrependimento</h2>
         <table border="2">
             <thead>
@@ -131,18 +144,25 @@
         </table>
     </div>
 
-    <div> <!--Agradecimento final e FORMS de feedback-->
-        <h3>Muito obrigado por chegar até aqui! <br> Poderia deixar o seu feedback para nos ajudar?</h3> <!--Agradecimento-->
-        <form action="Feedback">                                                  
+    <!--Agradecimento final e FORMS de feedback-->
+    <div>
+        <h3>Muito obrigado por chegar até aqui! <br> Poderia deixar o seu feedback para nos ajudar?</h3>
+        <form action="Feedback">
             <label for="nome">Nome:</label>
             <input type="text" name="nome" id="nome" required placeholder="Seu nome aqui">
+
             <br><br>
+
             <label for="email">E-mail:</label>
             <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+
             <br><br>
+
             <label for="indicacao">Quem você gostaria de ver em uma próxima biografia?</label>
             <textarea id="indicacao" name="indicacao" rows="1" placeholder="Ex: Albert Einstein"></textarea>
+
             <br><br>
+
             <label for="nota">De 0 a 10, qual nota você dá para este conteúdo?</label>
             <select id="nota" name="nota" required>
                 <option value="" disabled selected>Escolha uma nota</option>
@@ -158,6 +178,10 @@
                 <option value="9">9</option>
                 <option value="10">10 - Excelente</option>
             </select>
+
+            <br><br>
+
+            <button type="submit">Enviar</button>
         </form>
     </div>
 
